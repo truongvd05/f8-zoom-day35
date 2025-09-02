@@ -1,4 +1,4 @@
-import { HashRouter as Router, Routes, Route, NavLink} from 'react-router';
+import { HashRouter, Routes, Route, NavLink  } from 'react-router'
  
 import style from "./AppRoutes.module.scss";
 import Home from "../../pages/home";
@@ -12,7 +12,7 @@ import Buttons from '../../pages/Buttons';
  
 function AppRoutes() {
  return (
- <Router>
+ <HashRouter>
     <nav>
         <ul className={style.list}>
             <li><NavLink to="/">Home</NavLink></li>
@@ -35,7 +35,7 @@ function AppRoutes() {
         <Route path="/Weather" element={<Weather/>}/>
         <Route path="/Buttons" element={<Buttons/>}/>
     </Routes>
- </Router>)
+ </HashRouter>)
 }
 
 export default AppRoutes;

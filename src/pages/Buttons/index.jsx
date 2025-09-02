@@ -2,9 +2,6 @@ import style from './Button.module.scss'
 
 import Button from '../../components/Button';
 
-console.log(style);
-
-
 function Buttons() {
   return (
     <>
