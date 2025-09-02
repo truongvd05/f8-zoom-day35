@@ -1,0 +1,41 @@
+span {
+    display: inline-block;
+    font-size: 25px;
+    transform-origin: 0% 70%;
+    transform-style: preserve-3d;
+    color: cyan;
+    animation: animate 2.6s infinite linear;
+    animation-delay: var(--delay);
+}
+@keyframes animate {
+    35% {
+        transform: rotateZ(360deg);
+    }
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
+span:nth-child(even) {
+    color: pink;
+}
+
+.profile {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+}
+.profile > * {
+    font-size: 2rem;
+}
+.container {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
