@@ -10,18 +10,24 @@ function Button({
     href = false,
     size = "normal",
     disabled = false,
+    bordered = false,
+    loading = false,
+    btn = false,
     className,
     ...props
 }) {
     const Components = href ? "a" : "button";
     return <Components {...props} {...(href ? {href} : {})}
     className={clsx(
-        style[size],
-        style.btn,className,
+        style[size]
+        ,className,
         {
         [style.primary]: primary,
         [style.rounded]: rounded,
         [style.disabled]: disabled,
+        [style.bordered]: bordered,
+        [style.btn]: btn,
+        [style.loading]: loading,
     })}>
         {children}
     </Components>
@@ -33,6 +39,8 @@ Button.propTypes = {
     primary: PropTypes.bool,
     disabled: PropTypes.bool,
     rounded: PropTypes.bool,
+    bordered: PropTypes.bool,
+    loading: PropTypes.bool,
     href: PropTypes.string,
     size: PropTypes.string,
 }

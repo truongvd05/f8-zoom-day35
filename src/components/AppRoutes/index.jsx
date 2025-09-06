@@ -1,6 +1,5 @@
-import { HashRouter, Routes, Route, NavLink  } from 'react-router'
+import { BrowserRouter as Router, HashRouter, Routes, Route  } from 'react-router'
  
-import style from "./AppRoutes.module.scss";
 import Home from "../../pages/home";
 import Couter from '../../pages/Counter';
 import Todo from '../../pages/Todo';
@@ -9,22 +8,12 @@ import Products from '../../pages/Products';
 import Comments from '../../pages/Comments';
 import Weather from '../../pages/Weather';
 import Buttons from '../../pages/Buttons';
+import Navigation from '../../layouts/Navigation';
  
 function AppRoutes() {
  return (
  <HashRouter>
-    <nav>
-        <ul className={style.list}>
-            <li><NavLink to="/">Home</NavLink></li>
-            <li><NavLink to="/Counter">Counter</NavLink></li>
-            <li><NavLink to="/Todo">Todo</NavLink></li>
-            <li><NavLink to="/Profile">Profile</NavLink></li>
-            <li><NavLink to="/Products">Products</NavLink></li>
-            <li><NavLink to="/Comments">Comments</NavLink></li>
-            <li><NavLink to="/Weather">Weather</NavLink></li>
-            <li><NavLink to="/Buttons">Buttons</NavLink></li>
-        </ul>
-    </nav>
+    <Navigation/>
     <Routes>
         <Route path="/" element={<Home/>}/>
         <Route path="/Counter" element={<Couter/>}/>

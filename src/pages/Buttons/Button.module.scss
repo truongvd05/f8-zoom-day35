@@ -53,3 +53,26 @@
 .disabled {
     pointer-events: none;
 }
+
+.my-custom-class {
+    background-color: antiquewhite;
+    padding: 20px;
+    color: rgb(19, 183, 52);
+    background-color: transparent;
+    background: transparent;
+}
+
+.icon {
+    font-size: 2rem;
+    padding: 5px 20px;
+    animation: Turn 2s linear infinite;
+}
+
+@keyframes Turn {
+    from {
+        transform: rotate(0deg);
+    } to {
+        transform: rotate(360deg);
+
+    }
+}

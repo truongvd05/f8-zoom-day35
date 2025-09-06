@@ -16,7 +16,7 @@
 }
 
 .rounded {
-    border: 999px;
+    border-radius: 999px;
 }
 
 .btn {
@@ -52,4 +52,11 @@
 .disabled {
     pointer-events: none;
     opacity: 0.5;
+}
+.bordered {
+    border: 1px solid black;
+}
+.loading {
+    font-size: 0;
+    pointer-events: none;
 }
